@@ -1,3 +1,19 @@
+# AfterEarth – Environmental Memory with Qdrant
+
+## 🚀 One-Command Demo Setup (End-to-End Runnable)
+
+### Requirements
+- Docker Desktop
+- Python 3.10+
+
+---
+
+## ▶️ How to Run
+
+### 1. Clone the repo
+```bash
+git clone https://github.com/itsmeericroshan/afterearth-qdrant-environmental-memory.git
+cd afterearth-qdrant-environmental-memory
 # AfterEarth
 
 A Long-Term Environmental Memory & Accountability AI System powered by Qdrant.
